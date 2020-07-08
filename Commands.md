@@ -1,8 +1,6 @@
-# Commands
+## Checkout all available scripts and their help manual
 
 > dotbare doesn't have a man page yet (it is planned tho), for help, type dotbare [COMMAND] -h
-
-## Checkout all available scripts and their help manual
 
 ```sh
 # run dotbare without any arguments will display all available `f` scripts
