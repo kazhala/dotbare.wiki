@@ -24,7 +24,7 @@ Editing commits will perform a interactive rebase.
 - `-m, --modified`: list all modified files and open \$EDITOR to edit the selected files. Support multi selection.
 - `-c, --commit`: list all commits and edit the selected commit through interactive rebase.
 
-![fedit](https://user-images.githubusercontent.com/43941510/82388905-0d6c9c80-9a7e-11ea-845f-21338c2d3a1f.png)
+![fedit](https://user-images.githubusercontent.com/43941510/86588142-7d06fe80-bfce-11ea-847a-e835c7fc446c.png)
 
 ## fadd
 
@@ -35,7 +35,7 @@ Select files/directories or modified files through fzf and stage the selected fi
 - `-f, --file`: list all files in current directory and stage selected files. Support multi selection. (Used for staging new files to index).
 - `-d, --dir`: list all directory under current directory and stage selected directory. Support multi selection. (Used for staging new files to index).
 
-![fadd demo](https://user-images.githubusercontent.com/43941510/82388994-4e64b100-9a7e-11ea-953a-621d85347c57.png)
+![fadd demo](https://user-images.githubusercontent.com/43941510/86588426-028aae80-bfcf-11ea-8c2b-37d1a31da7bf.png)
 
 ## freset
 
@@ -77,7 +77,7 @@ edit, reset, revert and checkout the selected commits.
 - `-c, --checkout`: checkout selected commit and skip action menu.
 - `-y, --yes`: acknowledge all actions that will be taken and skip confirmation.
 
-![flog demo](https://user-images.githubusercontent.com/43941510/82389843-810fa900-9a80-11ea-9653-544816eb9eb8.png)
+![flog demo](https://user-images.githubusercontent.com/43941510/86588787-b4c27600-bfcf-11ea-9d8e-ebd7c67841f3.png)
 
 ## fstash
 
@@ -89,7 +89,7 @@ View and manage stash interactively.
 - `-d, --delete`: list all stashes and delete selected stash. Support multi selection.
 - `-p, --pop`: use `pop` instead of `apply`. (`pop` would remove the stash while `apply` preserve the stash).
 
-![fstash demo](https://user-images.githubusercontent.com/43941510/82390106-275bae80-9a81-11ea-8c7c-6573bb1ecada.png)
+![fstash demo](https://user-images.githubusercontent.com/43941510/86588942-079c2d80-bfd0-11ea-9c37-90db6390b3f2.png)
 
 ## fbackup
 
