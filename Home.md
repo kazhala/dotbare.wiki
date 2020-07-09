@@ -22,7 +22,7 @@
       - [get_branch](https://github.com/kazhala/dotbare/wiki/Custom-Scripts#get_branch)
       - [get_git_file](https://github.com/kazhala/dotbare/wiki/Custom-Scripts#get_git_file)
       - [get_modified_file](https://github.com/kazhala/dotbare/wiki/Custom-Scripts#get_modified_file)
-      - [get_stash)(https://github.com/kazhala/dotbare/wiki/Custom-Scripts#get_stash)
+      - [get_stash](https://github.com/kazhala/dotbare/wiki/Custom-Scripts#get_stash)
     - [search_file.sh](https://github.com/kazhala/dotbare/wiki/Custom-Scripts#search_filesh)
     - [preview.sh](https://github.com/kazhala/dotbare/wiki/Custom-Scripts#previewsh)
   - [Full example](https://github.com/kazhala/dotbare/wiki/Custom-Scripts#full-example)
