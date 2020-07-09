@@ -14,4 +14,4 @@
   - [finit: initialise/migrating dotbare](https://github.com/kazhala/dotbare/wiki/Commands#finit)
   - [funtrack: untrack files](https://github.com/kazhala/dotbare/wiki/Commands#funtrack)
   - [fupgrade: update dotbare](https://github.com/kazhala/dotbare/wiki/Commands#fupgrade)
-- [Custom Scrips](https://github.com/kazhala/dotbare/wiki/Custom-Scripts)
+- [Custom Scripts](https://github.com/kazhala/dotbare/wiki/Custom-Scripts)
