@@ -171,7 +171,7 @@ This example is very arbitrary..as really all my needs are covered when I'm deve
 the future would be worth to put as an example here.
 
 Let's say for example you want to delete a `dotbare` branch through fzf, but `dotbare` doesn't provide that functionality with "f" scripts.
-Of course you could just do `dotbare branch -D [branch name]`, but let's just say you want to it through fzf to select the branch.
+Of course, you could just do `dotbare branch -D [branch name]`, but let's just say you want to it through fzf to select the branch.
 
 ```sh
 #!/usr/bin/env bash
@@ -182,10 +182,20 @@ source "${mydir}"/../helper/git_query.sh
 
 selected_branch=$(get_branch 'select a branch to delete')
 
+[[ -z "${selected_branch}" ]] && exit 1
+
 remote_branch_regex="^remotes\/.*$"
 
 if [[ "${selected_branch}" =~ $remote_branch_regex ]]; then
-  read -r remote_name origin_name branch_name <<< $(echo "${selected_branch}" | awk -F "/" '{print $1 " " $2 " " $3}')
+  read -r remote_name origin_name branch_name <<< $(
+    echo "${selected_branch}" \
+      | awk -F "/" '{
+          remote=$1
+          origin=$2
+          sub($1 FS $2 FS, "")
+          print remote " " origin " " $0
+        }'
+  )
   git --git-dir="${DOTBARE_DIR}" --work-tree="${DOTBARE_TREE}" push -d "${origin_name}" "${branch_name}"
 else
   git --git-dir="${DOTBARE_DIR}" --work-tree="${DOTBARE_TREE}" branch -D "${selected_branch}"
