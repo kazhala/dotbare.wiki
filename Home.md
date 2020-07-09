@@ -1,5 +1,6 @@
 # Wiki contents
 
+- [Tips and Tricks](https://github.com/kazhala/dotbare/wiki/Tips-and-Tricks)
 - [Commands](https://github.com/kazhala/dotbare/wiki/Commands)
   - [Checkout all available scripts and their help manual](https://github.com/kazhala/dotbare/wiki/Commands#checkout-all-available-scripts-and-their-help-manual)
   - [fedit: edit dotfiles](https://github.com/kazhala/dotbare/wiki/Commands#fedit)
@@ -14,4 +15,3 @@
   - [funtrack: untrack files](https://github.com/kazhala/dotbare/wiki/Commands#funtrack)
   - [fupgrade: update dotbare](https://github.com/kazhala/dotbare/wiki/Commands#fupgrade)
 - [Custom Scrips](https://github.com/kazhala/dotbare/wiki/Custom-Scripts)
-- [Tips and Tricks](https://github.com/kazhala/dotbare/wiki/Tips-and-Tricks)
