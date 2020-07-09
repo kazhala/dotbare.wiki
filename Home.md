@@ -1,14 +1,5 @@
 # Wiki contents
 
-- [Customization](https://github.com/kazhala/dotbare/wiki/Customisation)
-  - [DOTBARE_DIR: location of the .git directory](https://github.com/kazhala/dotbare/wiki/Customisation#dotbare_dir)
-  - [DOTBARE_TREE: location of the work tree](https://github.com/kazhala/dotbare/wiki/Customisation#dotbare_tree)
-  - [DOTBARE_BACKUP: location to backup files](https://github.com/kazhala/dotbare/wiki/Customisation#dotbare_backup)
-  - [EDITOR: editor used to open files](https://github.com/kazhala/dotbare/wiki/Customisation#editor)
-  - [DOTBARE_KEY: keybinds](https://github.com/kazhala/dotbare/wiki/Customisation#dotbare_key)
-  - [DOTBARE_FZF_DEFAULT_OPTS: fzf customization](https://github.com/kazhala/dotbare/wiki/Customisation#dotbare_fzf_default_opts)
-  - [DOTBARE_PREVIEW: preview command](https://github.com/kazhala/dotbare/wiki/Customisation#dotbare_preview)
-  - [DOTBARE_DIFF_PAGER: fancy diff preview](https://github.com/kazhala/dotbare/wiki/Customisation#dotbare_diff_pager)
 - [Commands](https://github.com/kazhala/dotbare/wiki/Commands)
   - [Checkout all available scripts and their help manual](https://github.com/kazhala/dotbare/wiki/Commands#checkout-all-available-scripts-and-their-help-manual)
   - [fedit: edit dotfiles](https://github.com/kazhala/dotbare/wiki/Commands#fedit)
