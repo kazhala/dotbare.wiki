@@ -2,7 +2,7 @@
 
 - [Tips and Tricks](https://github.com/kazhala/dotbare/wiki/Tips-and-Tricks)
 - [Commands](https://github.com/kazhala/dotbare/wiki/Commands)
-  - [Checkout all available scripts and their help manual](https://github.com/kazhala/dotbare/wiki/Commands#checkout-all-available-scripts-and-their-help-manual)
+  - [checkout all available scripts and their help manual](https://github.com/kazhala/dotbare/wiki/Commands#checkout-all-available-scripts-and-their-help-manual)
   - [fedit: edit dotfiles](https://github.com/kazhala/dotbare/wiki/Commands#fedit)
   - [fadd: stage changes](https://github.com/kazhala/dotbare/wiki/Commands#fadd)
   - [freset: unstage changes](https://github.com/kazhala/dotbare/wiki/Commands#freset)
