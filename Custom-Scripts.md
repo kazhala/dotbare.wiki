@@ -1,5 +1,3 @@
-# What and Why
-
 `dotbare` may not contains all the functionalities of everyone's need as they were initially created based on my personal needs. Feel free to open
 feature request in issues or alternatively you could create your own custom scripts.
 
