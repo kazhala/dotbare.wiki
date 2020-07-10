@@ -171,7 +171,7 @@ This example is very arbitrary..as really all my needs are covered when I'm deve
 the future would be worth to put as an example here.
 
 Let's say for example you want to delete a `dotbare` branch through fzf, but `dotbare` doesn't provide that functionality with "f" scripts.
-Of course, you could just do `dotbare branch -D [branch name]`, but let's just say you want to it through fzf to select the branch.
+Of course, you could just do `dotbare branch -D [branch name]`, but let's just say you want to do it through fzf to select the branch.
 
 ```sh
 #!/usr/bin/env bash
