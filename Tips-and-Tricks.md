@@ -42,7 +42,7 @@
 
   ```vim
   command! Dots call fzf#run(fzf#wrap({
-    \ 'source': 'dotbare ls-files --full-name --directory "${DOTBARE_TREE}" | awk -v home="$HOME/" "{print home \$0}"',
+    \ 'source': 'dotbare ls-files --full-name --directory "${DOTBARE_TREE}" | awk -v home="${DOTBARE_TREE}/" "{print home \$0}"',
     \ 'sink': 'e',
     \ 'options': [ '--multi', '--preview', 'cat {}' ]
     \ }))
