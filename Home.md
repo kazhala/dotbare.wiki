@@ -2,6 +2,8 @@
 
 - [Tips and Tricks](https://github.com/kazhala/dotbare/wiki/Tips-and-Tricks)
 - [Completion](https://github.com/kazhala/dotbare/wiki/Completion)
+  - [zsh](https://github.com/kazhala/dotbare/wiki/Completion#zsh)
+  - [bash](https://github.com/kazhala/dotbare/wiki/Completion#bash)
 - [Commands](https://github.com/kazhala/dotbare/wiki/Commands)
   - [checkout all available scripts and their help manual](https://github.com/kazhala/dotbare/wiki/Commands#checkout-all-available-scripts-and-their-help-manual)
   - [fedit: edit dotfiles](https://github.com/kazhala/dotbare/wiki/Commands#fedit)
