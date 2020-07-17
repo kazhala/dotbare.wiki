@@ -89,6 +89,14 @@ View and manage stash interactively.
 
 ![fstash demo](https://user-images.githubusercontent.com/43941510/86588942-079c2d80-bfd0-11ea-9c37-90db6390b3f2.png)
 
+## fgrep
+
+Grep words within tracked files and select to edit them through fzf.
+
+- `-h, --help`: show the help message of `dotbare fstat` and exit.
+
+![fgrep demo](https://user-images.githubusercontent.com/43941510/87735227-4a53d600-c818-11ea-8644-580f5e756f98.png)
+
 ## fbackup
 
 Backup files to \$DOTBARE_BACKUP directory. This is particular useful when untracking files
@@ -131,7 +139,7 @@ By default, selected files are permanently untracked from git. Selected files wi
 remove from index while keeping the file in your current system. However, when your other
 machines pull down the changes, the untracked files will be deleted by git. This is a limitation
 with git, to overcome this, after untracking the files, run `dotbare fbackup` to backup all files on
-other machines before pulling down the changesto avoid any file loss.
+other machines before pulling down the changes to avoid any file loss.
 After pulling new changes, move the deleted files from backup back to their original position.
 More discussions [here](https://stackoverflow.com/questions/1274057/how-to-make-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore).
 
