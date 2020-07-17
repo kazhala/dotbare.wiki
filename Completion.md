@@ -1,13 +1,11 @@
-# Note: completion not released yet, will be released in the next patch
-
 `dotbare` currently support completion for zsh and bash. There are two types
 of completion, you could either enable command line completion for `dotbare` commands such as
 `dotbare <TAB>` `dotbare fadd <TAB>` or you could enable `git` commands completions.
 
 **Note**: if you choose to use the `git` commands completion, there will be a lot of limitations because
-`git` completion script are not aware of `$DOTBARE_DIR` and `$DOTBARE_TREE`, hence for example
+`git` completion script is not aware of `$DOTBARE_DIR` and `$DOTBARE_TREE`, hence for example
 when you do `dotbare add <TAB>`, `git` doesn't know where to look for modified files and will result
-in searching modified files in current directory.
+in searching modified files in the current directory.
 
 ## zsh
 
