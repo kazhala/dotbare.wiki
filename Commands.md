@@ -1,16 +1,11 @@
-## Checkout all available scripts and their help manual
+## dotbare
 
-> dotbare doesn't have a man page yet (it is planned tho), for help, type dotbare [COMMAND] -h
+Running `dotbare` without any arguments will display all available `f` scripts.
 
-```sh
-# run dotbare without any arguments will display all available `f` scripts
-dotbare
-# or checkout help for dotbare
-dotbare -h
-dotbare --help
-# for normal git help
-dotbare help
-```
+- `-h, --help`: display the help manual for `dotbare`.
+- `-v, --version`: print the version number of `dotbare`.
+- `-g, --git`: use `dotbare` as a generic fuzzy git client, `dotbare` will dynamically determine the top level `.git` folder and
+  all commands (`dotbare fadd`, `dotbare flog` etc) will perform action in the current work tree (i.e. current git directory).
 
 ## fedit
 
@@ -91,9 +86,14 @@ View and manage stash interactively.
 
 ## fgrep
 
-Grep words within tracked files and select to edit them through fzf.
+Grep words within tracked files and select to edit them through fzf. The words are listed as lines
+in fzf and is separated by columns. First column is the file name, second column is the line number
+and the third column and beyond are the content of the lines.
 
+- Default: start searching from 3rd column (excluding the file name and line number during search).
 - `-h, --help`: show the help message of `dotbare fstat` and exit.
+- `-c COL, --col COL`: specify the column number to start searching (e.g. `dotbare fgrep --col 2`).
+- `-f, --full`: include all column during search, as if using `--col 1`.
 
 ![fgrep demo](https://user-images.githubusercontent.com/43941510/87735227-4a53d600-c818-11ea-8644-580f5e756f98.png)
 
