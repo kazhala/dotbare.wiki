@@ -29,38 +29,18 @@ _dotbare_completion_cmd
 
 ### \_dotbare_completion_cmd
 
-Enable the completion for `dotbare` and it's subcommands.
-
-Arguments:
-
-- \$1: the command name that you want to enable completion, useful when you alias `dotbare` to other names, optional.
+Enable the completion for `dotbare` and it's subcommands. No extra actions required if you aliased `dotbare`.
 
 ```sh
 _dotbare_completion_cmd
 ```
 
-Lets say we aliased `dotbare` to `dots` for everyday usage.
-
-```sh
-_dotbare_completion_cmd dots
-```
-
 ### \_dotbare_completion_git
 
-Enable the completion for `git` commands.
-
-Arguments:
-
-- \$1: the command name that you want to enable completion, useful when you alias `dotbare` to other names, optional.
+Enable the completion for `git` commands. No extra actions required if you aliased `dotbare`.
 
 ```sh
 _dotbare_completion_git
-```
-
-Lets say we aliased `dotbare` to `dots` for everyday usage.
-
-```sh
-_dotbare_completion_git dots
 ```
 
 ## bash
@@ -108,3 +88,4 @@ Lets say we aliased `dotbare` to `config` for everyday usage.
 ```sh
 _dotbare_completion_git config
 ```
+
